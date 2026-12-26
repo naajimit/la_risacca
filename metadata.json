@@ -1,0 +1,6 @@
+{
+  "name": "La Risacca",
+  "description": "Italian, Sicilian, Mediterranean, Seafood, and Pizza restaurant in Pantelleria, Sicily, Italy. Explore our digital menu, photography gallery, and table reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
